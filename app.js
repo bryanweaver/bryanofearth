@@ -17,6 +17,7 @@
 
   const projects = [
     { name: "Bulletproof Test Prep", url: "https://bulletprooftestprep.com" },
+    { name: "Bulletproof Agent Prep", url: "https://bulletproofagentprep.com" },
     { name: "Claude Agent Kit", url: "https://github.com/bryanweaver/claude-agent-kit" },
     { name: "Mewscast", url: "https://mewscast.us" },
     { name: "The Comments Band", url: "https://comments-band.pages.dev" },
@@ -48,10 +49,10 @@ type <span class="cmd">resume</span> for the long version`,
       desc: "list featured projects",
       run: () => {
         const rows = projects.map(p => {
-          let line = `  <span class="cmd">${escape(p.name).padEnd(22)}</span><a href="${p.url}" target="_blank" rel="noopener">${p.url}</a>`;
+          let line = `  <span class="cmd">${escape(p.name).padEnd(24)}</span><a href="${p.url}" target="_blank" rel="noopener">${p.url}</a>`;
           if (p.extra) {
             p.extra.forEach(u => {
-              line += `\n  <span class="dim">${" ".repeat(22)}</span><a href="${u}" target="_blank" rel="noopener" class="dim">${u}</a>`;
+              line += `\n  <span class="dim">${" ".repeat(24)}</span><a href="${u}" target="_blank" rel="noopener" class="dim">${u}</a>`;
             });
           }
           return line;
@@ -139,6 +140,9 @@ type <span class="cmd">resume</span> for the long version`,
     "status": "now",
     "btp": "projects",
     "bulletproof": "projects",
+    "bap": "projects",
+    "agent-prep": "projects",
+    "bulletproof-agent-prep": "projects",
     "cak": "projects",
     "claude-agent-kit": "projects",
     "mewscast": "projects",
