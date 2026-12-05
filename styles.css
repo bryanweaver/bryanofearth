@@ -282,40 +282,40 @@ a:hover { text-decoration: underline; }
 .input-line {
   display: flex;
   align-items: center;
-  gap: 8px;
   padding-top: 6px;
   flex-wrap: nowrap;
 }
 .prompt { color: var(--accent); user-select: none; }
+.input-line .prompt { margin-right: 1ch; }
 #input {
   box-sizing: content-box;
   padding: 0;
+  margin: 0;
   background: transparent;
   border: none;
   outline: none;
   color: var(--fg);
   font-family: var(--mono);
-  font-size: 14px;
-  width: 1ch;
-  min-width: 1ch;
-  max-width: calc(100% - 24px);
+  font-size: inherit;
+  width: 2px;
+  min-width: 2px;
+  max-width: calc(100% - 3ch);
   caret-color: transparent;
 }
 #input::placeholder {
-  color: var(--muted);
-}
-#input:focus::placeholder {
   color: transparent;
 }
 .cursor {
   width: 0.55em;
   height: 1.15em;
+  margin-left: -2px;
   background: var(--accent);
   display: inline-block;
   vertical-align: text-bottom;
   animation: blink 1.05s steps(2) infinite;
   opacity: 0.85;
   flex-shrink: 0;
+  pointer-events: none;
 }
 @keyframes blink {
   50% { opacity: 0; }
