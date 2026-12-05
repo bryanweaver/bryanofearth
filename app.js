@@ -17,7 +17,6 @@
 
   const projects = [
     { name: "Bulletproof Test Prep", url: "https://bulletprooftestprep.com" },
-    { name: "VoteOut", url: "https://voteouteveryone.com" },
     { name: "Claude Agent Kit", url: "https://github.com/bryanweaver/claude-agent-kit" },
     { name: "Mewscast", url: "https://mewscast.us" },
     { name: "The Comments Band", url: "https://comments-band.pages.dev" },
@@ -39,8 +38,8 @@
         `<span class="hdr">about</span>
 Senior software developer in Houston, TX with ~12 years in production.
 Currently at <span class="ok">Pennymac</span>, shipping developer tooling and leading LLM
-adoption org-wide. On the side, I've founded or co-founded ventures
-spanning <span class="ok">civic tech</span>, <span class="ok">ed-tech</span>, and <span class="ok">AI agents</span>.
+adoption org-wide. On the side, I build ventures and projects
+spanning <span class="ok">ed-tech</span> and <span class="ok">AI agents</span>.
 
 type <span class="cmd">projects</span> to see what I'm working on
 type <span class="cmd">resume</span> for the long version`,
@@ -120,7 +119,7 @@ type <span class="cmd">resume</span> for the long version`,
   <span class="dim">data</span>          PostgreSQL · Supabase
   <span class="dim">cloud</span>         AWS · Vercel · Cloudflare
   <span class="dim">ai</span>            Claude API · Grok API · agent orchestration
-  <span class="dim">payments/ops</span>  Stripe · Lob
+  <span class="dim">payments</span>      Stripe
 
 <span class="dim">~12 years in production · 8 yrs React · 6 yrs TypeScript</span>`,
     },
@@ -140,7 +139,6 @@ type <span class="cmd">resume</span> for the long version`,
     "status": "now",
     "btp": "projects",
     "bulletproof": "projects",
-    "voteout": "projects",
     "cak": "projects",
     "claude-agent-kit": "projects",
     "mewscast": "projects",
