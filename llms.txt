@@ -1,6 +1,6 @@
 # Bryan Weaver (bryanofearth)
 
-> Senior software developer in Houston, Texas, with roughly 12 years of production experience. Currently at Pennymac shipping developer tooling and leading LLM adoption org-wide. On the side, co-founded Bulletproof Test Prep, founded Vote Out Everyone LLC (VoteOut), authored the open-source Claude Agent Kit and Mewscast, and created The Comments Band.
+> Senior software developer in Houston, Texas, with roughly 12 years of production experience. Currently at Pennymac shipping developer tooling and leading LLM adoption org-wide. On the side, co-founded Bulletproof Test Prep, authored the open-source Claude Agent Kit and Mewscast, and created The Comments Band.
 
 Primary site: https://bryanofearth.com
 Resume: https://bryanweaver.github.io/resume/
@@ -33,9 +33,6 @@ Email: weaverb9@gmail.com
 ### Bulletproof Test Prep — https://bulletprooftestprep.com
 Co-founder (since Sep 2025). Adaptive learning SaaS that helps aspiring home inspectors pass the National Home Inspector Examination (NHIE). Multi-tenant Next.js + Supabase platform with an intelligent quiz engine, taxonomy-based mastery tracking, Stripe-powered subscriptions, and an AI-driven customer support system built on Claude. Supports B2C and B2B white-label deployments.
 
-### VoteOut (Vote Out Everyone LLC) — https://voteouteveryone.com
-Founder (since Apr 2026). Nonpartisan civic-tech platform. Address-based ballot lookup identifies every federal and state incumbent. Provides printable pocket cards and a Stripe + Lob–powered postcard product that ships paper ballots to voters. Integrates Google Civic, OpenFEC, and OpenStates APIs. Built with Next.js 14 (App Router), TypeScript, Supabase, and Vercel.
-
 ### Claude Agent Kit — https://github.com/bryanweaver/claude-agent-kit
 Open-source Claude Code plugin that coordinates seven specialized AI agents and twelve workflow skills for parallel feature shipping, testing, and deployment. Published and live.
 
@@ -53,7 +50,7 @@ Backend: Node.js, Next.js API Routes, serverless.
 Data: PostgreSQL, Supabase.
 Cloud: AWS, Vercel, Cloudflare.
 AI / LLM: Claude API, Grok API, agent orchestration.
-Payments / ops: Stripe, Lob.
+Payments: Stripe.
 
 Experience markers: ~12 years total; ~8 years React; ~6 years TypeScript; ~5 years Python.
 
