@@ -280,9 +280,9 @@ type <span class="cmd">resume</span> for the long version`,
 
   // ---- Input width auto-sizing (for block cursor positioning) ----
   function syncInputWidth() {
-    const len = input.value.length || 1;
-    input.style.width = (len + 0.1) + "ch";
-    input.scrollLeft = 0;
+    const len = input.value.length;
+    input.style.width = len ? `calc(${len}ch + 2px)` : "2px";
+    if (input.scrollWidth <= input.clientWidth + 2) input.scrollLeft = 0;
   }
   input.addEventListener("input", syncInputWidth);
   syncInputWidth();
